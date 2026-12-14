@@ -2,32 +2,118 @@
 
 A customizable glassmorphism new-tab dashboard by [TheCoding Freak](https://github.com/Freak644). [Source repository](https://github.com/Freak644/Glassy_DashBoard) · MIT license.
 
-## Getting started
+<p align="center">
+  <img src="./src/assets/release-demo.gif" alt="Glassy Dashboard Demo" width="700">
+</p>
+
+---
+
+## 🚀 Features
+
+- 🎨 Modern glassmorphism UI For your browser
+- 📑 Bookmark Manager
+- 🔍 Instant bookmark search
+- ⭐ Frequently visited websites
+- ⚡ Quick access dashboard
+- 🌓 Light & Dark themes
+- 🗑️ Bookmark deletion
+- 📂 Folder-based bookmark organization
+- 🖼️ Animated new tab experience
+- 🔒 Privacy-friendly (runs locally)
+
+---
+
+
+
+---
+
+## 📦 Installation
+1. Download the ZIP from Releases
+2. Extract it
+3. Go to chrome://extensions
+4. Enable Developer Mode
+5. Click Load Unpacked
+6. Select the extracted folder
+### Clone the repository
+
+
+##👨‍💻 Create your own version 
+```bash
+git clone https://github.com/Freak644/Glassy_DashBoard.git
+```
+
+### Install dependencies
 
 ```bash
 npm install
+```
+
+### Start development
+
+```bash
 npm run dev
 ```
 
-For Chrome or Brave, run `npm run build`, open the extensions manager, enable Developer Mode and load the `dist` directory as an unpacked extension.
+### Build
 
-## Features
+```bash
+npm run build
+```
 
-- Four glass themes, day/night modes, image and video wallpapers.
-- Customizable widgets, smart search, weather, calendar, notes, tasks, clipboard and shortcuts.
-- Focus timer with 25-minute focus, 5-minute break and 15-minute long break.
-- Pixel Arcade with Neon Courier and Pixel Highway.
-- Local settings, scores and timer state; no account or backend required.
+Load the generated `dist` folder as an **Unpacked Extension** in Chrome.
 
-## V2.6 changelog
+---
 
-- Selecting a timer mode no longer resets the active countdown. The active mode is indicated with a dot and a status line.
-- Starting another mode requires confirmation; accepting stops and resets the previous running mode. Cancel leaves it running. Paused modes retain their remaining time.
-- Timer deadlines are persisted, and legacy V2.5 timer data is migrated. Completion is reconciled on return to the widget. This is not a background alarm service or cross-tab synchronization system.
-- Pixel Highway: two lanes, increasing traffic speed, jumping, keyboard/touch controls, local distance records. Use A/D or arrows, Space to jump, R to restart.
-- Neon Courier remains available in the arcade selector.
-- V2.5 calendar fixes, visible bookmark close button, `my-scroll` styling and developer credits retained.
+## 🛠 Built With
 
-## V3.0 roadmap
+- React
+- Vite
+- Tailwind CSS
+- Chrome Extension Manifest V3
 
-Server-side score storage and global leaderboards are planned, not implemented. Local scores are untrusted and should not be imported as verified competitive scores.
+---
+
+## 📁 Project Structure
+
+```text
+src/
+ ├── components/
+ ├── pages/
+ ├── hooks/
+ ├── lib/
+ ├── assets/
+ └── App.jsx
+```
+
+---
+
+## 🗺 Roadmap
+
+- [x] Modern Dashboard
+- [x] Bookmark Manager
+- [x] Search
+- [x] Theme Switcher
+- [x] Wallpapers
+- [x] Weather Widget
+- [x] Notes
+- [x] Todo List
+- [x] Custom Widgets
+- [ ] AI Assistant
+
+---
+
+## 🤝 Contributing
+
+Contributions, issues and feature requests are welcome.
+
+---
+
+## 📜 License
+
+MIT License
+
+---
+
+<p align="center">
+Made with ❤️ using React & Chrome Extension APIs
+</p>
