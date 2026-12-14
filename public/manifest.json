@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Glassy Dashboard",
-  "version": "1.0",
+  "version": "2.6.0",
   "description": "Aura styled browser UI with custom New Tab dashboard",
   "chrome_url_overrides": {
     "newtab": "index.html"
@@ -9,12 +9,17 @@
   "permissions": [
     "bookmarks",
     "topSites",
-    "favicon"
+    "favicon",
+    "storage"
   ],
   "icons": {
     "16": "./favicon.png",
     "32": "./favicon.png",
     "48": "./favicon.png",
     "128": "./favicon.png"
-  }
+  },
+  "host_permissions": [
+    "https://geocoding-api.open-meteo.com/*",
+    "https://api.open-meteo.com/*"
+  ]
 }

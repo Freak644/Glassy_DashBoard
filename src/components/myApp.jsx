@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import NewTab from "../page/newTab";
+import NewTab from "../v2/Dashboard";
 import { Apps, database } from "../lib/globalState";
 import '../assets/style/pasesTwo.css'
 
@@ -26,6 +26,7 @@ export default function MyApp() {
                             isGet: true
                         });
                     }
+                    setReady(true);
                 });
             } else {
                 const savedDB = JSON.parse(
@@ -52,7 +53,7 @@ export default function MyApp() {
                 }
             }
 
-            setReady(true)
+            if (!(typeof chrome !== "undefined" && chrome.storage?.local)) setReady(true);
         }, []);
 
         useEffect(()=>{

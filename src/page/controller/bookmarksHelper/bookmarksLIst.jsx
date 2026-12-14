@@ -1,3 +1,4 @@
+import { X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { toggler } from "../../../lib/globalToggles";
 
@@ -107,9 +108,9 @@ export default function BookmarkList() {
 
                     <button
                         onClick={() => toggleTab({ toggleBookmarks: false })}
-                        className="w-11 h-11 rounded-xl bg-white/5 hover:bg-white/10 transition"
+                        aria-label="Close bookmarks" title="Close bookmarks" className="g25-book-close w-11 h-11 rounded-xl transition"
                     >
-                        <i className="bx bxs-left-arrow-circle text-3xl text-white"></i>
+                        <X size={24}/>
                     </button>
 
                     <div className="flex-1 relative">
